@@ -94881,7 +94881,7 @@ return A.u($async$qp,r)},
 Mr(a){if(a===($.jD&&$.dq().j(0,B.bB)&&$.cv.j(0,B.bs)))return
 this.E(new A.aCD(this,a))
 A.aY(a?"opium_mode_on":"opium_mode_off",null)},
-atJ(){var s=null,r=new A.aCt(this),q=A.a_(A.o(4283256141),2),p=A.a0(30),o=A.a9(A.a1(A.W("Opium Theme",s,s,s,s,s,s,s,A.U(s,s,B.bs,s,s,s,s,s,"Schyler",s,s,10,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),s,s),4),n=A.a5(s,s,10),m=r.$3("Off",!($.jD&&$.dq().j(0,B.bB)&&$.cv.j(0,B.bs)),!1),l=A.a5(s,s,3),k=t.p
+atJ(){var s=null,r=new A.aCt(this),q=A.a_(A.o(4283256141),2),p=A.a0(30),o=A.a9(A.a1(A.W("OPIUM",s,s,s,s,s,s,s,A.U(s,s,B.bs,s,s,s,s,s,"Schyler",s,s,10,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),s,s),4),n=A.a5(s,s,10),m=r.$3("Off",!($.jD&&$.dq().j(0,B.bB)&&$.cv.j(0,B.bs)),!1),l=A.a5(s,s,3),k=t.p
 return A.B(s,new A.V(B.aV,A.aU(A.b([o,A.a9(A.aW(A.b([n,m,l,r.$3("On",$.jD&&$.dq().j(0,B.bB)&&$.cv.j(0,B.bs),!0),A.a5(s,s,10)],k),B.m,B.n),6),A.a5(s,3,s)],k),B.t,B.m,B.n),s),B.a8,s,s,new A.O(B.bB,s,q,p,B.q,s,B.i),s,45,s,s,s,s,120)},
 Vw(){var s,r,q,p,o,n=3202408672,m=null,l="Schyler",k=2573367896,j=A.a_(B.f,1.3),i=A.a0(30),h=A.o(n),g=A.a9(A.a1(A.W("Artist Signature",m,m,m,m,m,m,m,A.U(m,m,m,m,m,m,m,m,l,m,m,10,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),m,m),4),f=A.a5(m,m,10),e=$.ku,d=e?1.3:1.9
 e=!e
